@@ -9,4 +9,6 @@ export class AccountService {
 		const users = await this.prismaService.user.findMany()
 		return users
 	}
+
+	
 }
